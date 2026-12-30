@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: http://portfolio.itsmrpm.ir/sitemap.xml
